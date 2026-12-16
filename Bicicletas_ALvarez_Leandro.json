@@ -1,0 +1,53 @@
+{
+  "id": "EST-SS-014",
+  "nombre": "Estación La Concha - Alderdi Eder",
+  "estado": "operativa",
+  "reserva_previa": true,
+  "ultima_actualizacion": "2026-12-15",
+  "ubicacion": {
+    "direccion": "Paseo de la Concha, 1",
+    "ciudad": "Donostia / San Sebastián",
+    "zona": "Centro"
+  },
+  "tarifas": {
+    "moneda": "EUR",
+    "precio_desbloqueo": 0.50,
+    "metodos_pago": [
+      "tarjeta_credito",
+      "bizum",
+      "abono_transporte"
+    ]
+  },
+  "bicicletas": [
+    {
+      "bicicleta": {
+        "codigo": "BICI-001-URB",
+        "modelo": "E-Kalea Lite",
+        "tipo": "urbana"
+      },
+      "estado": "disponible",
+      "bateria_pct": 88,
+      "precio_minuto": 0.15
+    },
+    {
+      "bicicleta": {
+        "codigo": "BICI-002-DEP",
+        "modelo": "Urgull Sprint X",
+        "tipo": "deportiva"
+      },
+      "estado": "en_uso",
+      "bateria_pct": 54,
+      "precio_minuto": 0.22
+    },
+    {
+      "bicicleta": {
+        "codigo": "BICI-003-CRG",
+        "modelo": "Igeldo Heavy Cargo",
+        "tipo": "cargo"
+      },
+      "estado": "mantenimiento",
+      "bateria_pct": 18,
+      "precio_minuto": 0.30
+    }
+  ]
+}
